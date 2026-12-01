@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sosofiwi/sosofiwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ✦ Bem-vindo ao meu perfil ! ✦
 
-Here are some ideas to get you started:
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1E90FF&center=true&vCenter=true&width=450&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Interesse+em+Dados+e+QA;Movida+a+caf%C3%A9+%E2%98%95+e+curiosidade)](https://git.io/typing-svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="nome-do-arquivo.gif" width="300" alt="gif">
+
+</div>
+
+Oi, eu sou **Sofia**! Tenho 18 anos, moro em Salvador (BA) e estudo **Sistemas de Informação** na UniJorge. ☕
+
+### 😊 Idiomas
+Português (nativo) | Inglês B2
+
+### Minha Stack ♡
+![Techs](https://skillicons.dev/icons?i=html,css,js,c,mysql,git&theme=dark)
+
+
+### Entre em contato!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sofia-lago-nobre)
