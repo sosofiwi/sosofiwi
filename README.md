@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1E90FF&center=true&vCenter=true&width=450&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Movida+a+caf%C3%A9+%E2%98%95+e+curiosidade)](https://git.io/typing-svg)
 
-<img src="nome-do-arquivo.gif" width="300" alt="gif">
+<img src="rei-ayanami.gif" width="300" alt="gif">
 
 </div>
 
